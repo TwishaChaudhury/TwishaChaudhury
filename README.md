@@ -10,7 +10,7 @@ I build end-to-end web applications, scalable data pipelines, and explainable ma
 ### 🚀 Featured Engineering & Research Work
 
 * **[PaperTrail XAI](https://github.com/TwishaChaudhury/papertrail-xai)** — Interactive full-stack Explainable AI & counterfactual analysis sandbox (`React`, `Vite`, `Node.js`, `Express`, `SQLite`).
-* **[TaskFlow](https://github.com/TwishaChaudhury/taskflow)** — Full-stack task & workflow management platform with relational persistence (`React`, `Node.js`, `Express`, `better-sqlite3`).
+* **[MedBook-App](https://github.com/TwishaChaudhury/MedBook-App)** — Lightweight full-stack doctor appointment booking platform featuring real-time slot selection, search filtering, and transactional double-booking prevention (`Node.js`, `Express`, `SQLite`, `HTML/CSS/JS`).
 * **FetalAI-X (Explainable Clinical ML)** — Hybrid `ANN–LGBM` predictive pipeline with `LIME`-based interpretability for clinical decision support (99.46% test accuracy, 0.9997 AUC).
 * **Bangla-VoiceShield (Audio Deepfake Detection)** — Hybrid `ResNet–BiLSTM` architecture with XAI explanations for Bangla audio deepfake detection (95.95% accuracy, 98.16% AUC).
 
