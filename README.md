@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Twisha Saha Chaudhury 👋
 
-<!--
-**TwishaChaudhury/TwishaChaudhury** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Software Engineer & Applied AI Researcher**  
+M.Sc. in Computer Science & Engineering | Research Team Lead @ eChithi HQ
 
-Here are some ideas to get you started:
+I build end-to-end web applications, scalable data pipelines, and explainable machine learning systems—bridging production software engineering with interpretable AI research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Engineering & Research Work
+
+* **[PaperTrail XAI](https://github.com/TwishaChaudhury/papertrail-xai)** — Interactive full-stack Explainable AI & counterfactual analysis sandbox (`React`, `Vite`, `Node.js`, `Express`, `SQLite`).
+* **[TaskFlow](https://github.com/TwishaChaudhury/taskflow)** — Full-stack task & workflow management platform with relational persistence (`React`, `Node.js`, `Express`, `better-sqlite3`).
+* **FetalAI-X (Explainable Clinical ML)** — Hybrid `ANN–LGBM` predictive pipeline with `LIME`-based interpretability for clinical decision support (99.46% test accuracy, 0.9997 AUC).
+* **Bangla-VoiceShield (Audio Deepfake Detection)** — Hybrid `ResNet–BiLSTM` architecture with XAI explanations for Bangla audio deepfake detection (95.95% accuracy, 98.16% AUC).
+
+---
+
+### 🛠️ Core Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Python, JavaScript (ES6+), C/C++, Java, SQL (PL/SQL, SQLite) |
+| **Full-Stack & Backend** | React, Vite, Node.js, Express, Django, REST APIs |
+| **AI / ML & Explainability** | TensorFlow/Keras, LightGBM, scikit-learn, LIME, SHAP, Grad-CAM |
+| **Data & Analytics** | Pandas, NumPy, Oracle Database, RFM Modeling, K-Means Clustering |
+| **DevOps & Tools** | Git, GitHub Actions, Linux, Docker, LaTeX, Figma |
+
+---
+
+### 📫 Connect With Me
+* **GitHub:** [@TwishaChaudhury](https://github.com/TwishaChaudhury)
+* **Focus Areas:** Full-Stack Engineering • Applied AI / ML • Backend Systems • Data Engineering
